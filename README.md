@@ -6,7 +6,7 @@ This project is a simple Twitter-like platform that allows users to post tweets,
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/Anim3shSinha/YellowClone.git
+   git clone https://github.com/saketsinha21/YellowClone.git
    cd YellowClone
    
 2. **Install dependencies for both the server and client:**
@@ -57,13 +57,5 @@ You can experience the Twitter Clone application live by visiting the following 
 
 Here are some screenshots from the Twitter Clone application to give you a glimpse of its user interface:
 
-1. **Home Page:**
-   ![image](https://github.com/Anim3shSinha/YellowClone/assets/76643531/0a190ac4-2a22-4074-80df-6a1bedd163b5)
-2. **Profile Page:**
-   ![image](https://github.com/Anim3shSinha/YellowClone/assets/76643531/36177979-b31c-495d-b40b-9ee75c457bee)
-3. **Editing Tweets:**
-  ![image](https://github.com/Anim3shSinha/YellowClone/assets/76643531/0e3dc74c-ad07-44e8-bcb1-1369431d1e41)
-4. **Follow other users**
-   ![image](https://github.com/Anim3shSinha/YellowClone/assets/76643531/ed63bb83-bb99-4134-9347-a08087b11464)
 
 
