@@ -20,7 +20,7 @@ This project is a simple Twitter-like platform that allows users to post tweets,
 
 You can experience the Twitter Clone application live by visiting the following link:
 
-[Live Demo](https://animesh-twitter-clone.netlify.app/)
+[Live Demo](https://saket-twitter-clone.netlify.app/)
 
 ## Implemented Features
 
